@@ -1,0 +1,6 @@
+#!/bin/bash
+
+#print the  message
+echo "This is my first script"
+exit 0
+#Hi
